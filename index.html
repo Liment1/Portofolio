@@ -4,28 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Welliam | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
     <nav>
-        <div class="logo">Welliam.</div>
+        <div class="logo">WELLIAM.</div>
         <ul class="nav-links">
-            <li><a href="#about">About Me</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
     <header class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm <span class="highlight">Welliam</span></h1>
-            <h2>Undergraduate Student & Aspiring Developer</h2>
-            <p>Passionate about building scalable software and solving real-world problems. Currently looking for 2026 Internship opportunities.</p>
-            <div class="hero-btns">
-                <a href="#projects" class="btn primary">View My Work</a>
-                <a href="resume.png" class="btn secondary" target="_blank">Download Resume</a>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">Open to Work</div>
+                
+                <h1>Building Scalable <br> <span class="highlight">Backend Systems</span></h1>
+                
+                <p>Hi, I'm <strong>Welliam Prasetio Hoedoto</strong>. An undergraduate student focused on Mobile Development, Data Science, and robust Web Architecture.</p>
+                
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="./resume.pdf" class="btn secondary" target="_blank"><i class="fas fa-download"></i> Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                 <img src="https://ui-avatars.com/api/?name=Welliam+Prasetio&background=2563eb&color=fff&size=512" alt="Welliam Profile">
             </div>
         </div>
     </header>
@@ -34,15 +46,58 @@
         <h2 class="section-title">About Me</h2>
         <div class="about-grid">
             <div class="about-text">
-                <p>I am currently studying Computer Science at Universitas Multimedia Nusantara. My focus is on Backend Web Development & Data Science. I love turning complex problems into simple, beautiful interface designs.</p>
+                <p>I am currently studying Informatics at Universitas Multimedia Nusantara with a GPA of 3.95. My technical focus is on scalable backend systems and API development. I have experience as a Lab Assistant, helping others understand complex algorithms.</p>
                 <br>
+
                 <h3>Tech Stack</h3>
-                <div class="skills">
-                    <span>Python</span>
-                    <span>JavaScript</span>
-                    <span>React</span>
-                    <span>SQL</span>
-                    <span>Git</span>
+                <div class="skills-container">
+                    
+                    <div class="skill-category">
+                        <h4>Languages</h4>
+                        <div class="skills">
+                            <span>Kotlin</span>
+                            <span>PHP</span>
+                            <span>JavaScript</span>
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>C/C++</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4>Backend</h4>
+                        <div class="skills">
+                            <span>Laravel 11</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>Firebase</span>
+                            <span>REST APIs</span>
+                            <span>Auth/RBAC</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4>Mobile & Database</h4>
+                        <div class="skills">
+                            <span>Android Native (XML)</span>
+                            <span>MVVM</span>
+                            <span>Room DB</span>
+                            <span>Retrofit</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4>Frontend & Tools</h4>
+                        <div class="skills">
+                            <span>React</span>
+                            <span>Livewire</span>
+                            <span>Bootstrap</span>
+                            <span>Git</span>
+                            <span>Linux</span>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -56,16 +111,18 @@
 
     <section id="contact" class="container">
         <h2 class="section-title">Get In Touch</h2>
-        <p class="contact-text">I am currently open to internship opportunities. Feel free to connect!</p>
-        <div class="social-links">
-            <a href="mailto:welliamgg@gmail.com.com"><i class="fas fa-envelope"></i> Email</a>
-            <a href="https://www.linkedin.com/in/welliam-prasetio-hoedoto-910a63268/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/Liment1" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <div class="contact-box">
+            <p class="contact-text">I am currently looking for <strong>Summer 2026 Internship</strong> opportunities.</p>
+            <div class="social-links">
+                <a href="mailto:welliamgg@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+                <a href="https://www.linkedin.com/in/welliam-prasetio-hoedoto-910a63268/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/Liment1" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2025 Welliam @ Universitas Multimedia Nusantara.</p>
+        <p>&copy; 2026 Welliam | Universitas Multimedia Nusantara.</p>
     </footer>
 
     <script src="script.js"></script>
